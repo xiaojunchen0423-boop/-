@@ -339,33 +339,32 @@ const DEFAULT_DATA = {
     { type: "absent", text: "考勤异常：0 人",    who: "" },
   ],
     lastWeek: [
-    { title: "一、人事板块", items: [
-      "完成新员工入职工作安排",
-      "按需完成社保公积金购买（还剩聚客）",
-      "收取相关简历（财务实习生为主）",
-      "初步了解 KOL 项目相关事宜"
+    { title: "一、人事板块 (4项)", items: [
+      "完成月度考勤",
+      "完成工资表提交及审核（儒商除外）",
+      "员工离职资料处理：刘志彬",
+      "完成 KOL 项目内容承接"
     ]},
-    { title: "二、行政板块", items: ["暂未"] },
-    { title: "三、工商板块", items: ["暂未"] },
-    { title: "四、AI 工具模块", items: [
-      "伟文相关项目报告已收取"
-    ]}
+    { title: "二、行政板块 (3项)", items: [
+      "完成同福西租金支付",
+      "完成月度报销提交",
+      "完成财务顾问费用支付申请"
+    ]},
+    { title: "三、工商板块", items: ["暂无"] },
+    { title: "四、AI 工具模块", items: ["暂无"] }
   ],
 
   thisWeek: [
-    { title: "一、人事板块 (7项)", progress: 100, items: [
-      "完成月度考勤",
-      "完成聚客社保购买",
-      "完成月度工资核算",
-      "完成月度报销整理",
-      "完成 KOL 项目承接",
-      "完成人员离职协调",
-      "推进面试邀约"
+    { title: "一、人事板块 (3项)", progress: 65, items: [
+      "推进面试邀约",
+      "按需完成儒商工资表",
+      "完成云算力实习生资料补回"
     ]},
-    { title: "二、行政板块 (1项)", progress: 100, items: [
-      "完成同福西费用支付"
+    { title: "二、行政板块 (2项)", progress: 50, items: [
+      "推进整理 KOL 项目内容（目前较为碎片化）",
+      "完成IFC相关费用支付"
     ]},
-    { title: "三、工商板块", progress: 0, items: ["暂未"] },
+    { title: "三、工商板块", progress: 0, items: ["暂无"] },
     { title: "四、AI 工具模块", progress: 0, items: ["暂无"] }
   ],
 
@@ -450,7 +449,7 @@ function renderAll() {
   renderSubjects();
   renderDetails();
   renderModuleGrid('lastWeekGrid', currentData.lastWeek, null);
-  renderModuleGrid('thisWeekGrid', currentData.thisWeek, [75, 60, 0, 45]);
+  renderModuleGrid('thisWeekGrid', currentData.thisWeek, [65, 50, 0, 0]);
   renderRisks();
   renderAI();
 }
