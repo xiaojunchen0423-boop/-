@@ -334,70 +334,72 @@ const DEFAULT_DATA = {
     { name: "儒商",    employees: 2,  boss: 0, attached: 1,  note: "员工2 + 挂靠1" },
   ],
   details: [
-    { type: "out",    text: "本周离职：0 人",    who: "" },
-    { type: "in",     text: "本周入职：0 人",    who: "" },
-    { type: "absent", text: "考勤异常：0 人",    who: "" },
+    { type: "out",    text: "本周离职：Ally 团队 1 人（资料已归档并上传系统）", who: "本月度社保公积金需同步减员" },
+    { type: "in",     text: "本周入职：0 人",    who: "AI 交付工程师面试 1 人，待反馈后推进" },
+    { type: "absent", text: "社保公积金：费用统计已完成", who: "按统计结果执行购买，含本月度减员" },
   ],
     lastWeek: [
     { title: "一、人事板块 (4项)", items: [
-      "MPF 完成供款申请",
-      "完成工资表提交及审核",
-      "云算力实习生协议等资料已收回及归档",
-      "完成财务实习生简历并交付"
+      "完成 AI 交付工程师面试 1 人",
+      "完成 joincom 工资表",
+      "进行简历筛选",
+      "Ally 团队人员离职（资料已归档及上传系统）"
     ]},
-    { title: "二、行政板块 (3项)", items: [
-      "IFC 相关费用支付申请",
-      "法丞月度费用支付申请",
-      "月度行政用品采购"
+    { title: "二、行政板块 (4项)", items: [
+      "完成 IFC 保洁费用支付",
+      "完成素社租金、服务费支付",
+      "完成晞诚财务费用支付",
+      "完成云算力注册地费用支付"
     ]},
     { title: "三、KOL 板块 (2项)", items: [
-      "KOL（轮椅小厨娘）：补充协议内容跟进",
-      "KOL（皮蛋）：视频内容音频异常，已沟通进行修改"
+      "完成月度报告提供",
+      "推进轮椅小厨娘补充协议修正"
     ]},
-    { title: "四、AI 小工具板块", items: ["KOL 合同汇总整理"] }
+    { title: "四、AI 小工具板块", items: ["暂无"] }
   ],
 
   thisWeek: [
-    { title: "一、人事板块 (2项)", progress: 70, items: [
-      "根据反馈完成面试邀约",
-      "完成 joincom 工资表提交"
+    { title: "一、人事板块 (2项)", progress: 50, items: [
+      "待反馈后推进面试",
+      "完成社保公积金费用统计及按需购买（本月度需减员）"
     ]},
     { title: "二、行政板块 (2项)", progress: 60, items: [
-      "协助琪琦跟进年会伴手礼相关内容",
-      "指导琪琦完成报销提交"
+      "完成月度行政报销",
+      "ETC 发票提交"
     ]},
-    { title: "三、KOL 板块 (1项)", progress: 50, items: [
-      "跟进轮椅小厨娘补充协议内容"
+    { title: "三、KOL 板块 (1项)", progress: 45, items: [
+      "推进补充协议沟通"
     ]},
-    { title: "四、AI 工具模块", progress: 0, items: ["暂无"] }
+    { title: "四、AI 小工具模块", progress: 0, items: ["暂无"] }
   ],
 
     risks: [
-    { level: "high", title: "年会伴手礼已启动但时间窗紧，需锁死节点", impact: "本周协助琪琦跟进伴手礼相关内容，而年会拟于 2027 年 1 月 16 日举办，伴手礼涉及选品、比价、打样、定制与物流，是当前唯一带硬截止日的事项，若节点不锁将直接挤压后续物料与邀请函发出时间", action: "本周内定选品方向与预算区间，列出打样与到货倒排时间表，明确决策人与比价家数，并与场地确认同步推进" },
-    { level: "high", title: "新人上手期的事务交接缺标准动作", impact: "本周两条行政事项均为协助与指导琪琦完成（伴手礼、报销提交），说明新人正处于带教期，若只靠口头带教不沉淀清单，易出现漏项、返工与审批被打回", action: "把报销提交与伴手礼跟进各写成一页操作清单（含凭证要求、审批链、常用供应商），下周起改为琪琦主做、你复核" },
-    { level: "mid", title: "面试邀约完成但反馈闭环待跟进", impact: "本周已根据反馈完成面试邀约，比前期持续“推进”有实质进展，但邀约到实际到面、评估之间仍有断层，财务实习生岗位空缺需尽快收口", action: "明确到面人数与面试时间，记录候选人反馈与未到面原因，设截止日，无响应即转下一批简历" },
-    { level: "mid", title: "轮椅小厨娘补充协议仍在跟进，签署状态待落定", impact: "上周已跟进补充协议内容，本周仍需继续跟进，说明协议条款或双方确认尚未闭环，KOL 合作的权利义务与内容权属处于未最终约定状态", action: "列出待确认条款清单与各方责任人，给出签署截止日；签署后同步归档至 KOL 合同汇总，联动更新合同台账" },
-    { level: "mid", title: "joincom 工资表提交后的口径留痕", impact: "本周完成 joincom 工资表提交，加上上周 MPF 供款申请与工资表审核，薪酬与供款动作已集中完成，若不在本月内固定核算口径与留档路径，下月易重复核对", action: "将考勤天数、社保基数、MPF 供款口径整理成一页说明并归档，确认下月起各主体是否并入同一张主表核算" },
+    { level: "high", title: "社保公积金减员与购买若漏做或迟做，直接影响在保状态", impact: "本周需完成社保公积金费用统计并按月购买，且本月度存在减员（上周 Ally 团队人员已离职并归档），减员名单、生效月份与实际在保人数三者一旦错位，将出现多缴、漏缴或参保状态异常，且事后补缴成本高、不可逆", action: "以离职归档记录核对减员名单与生效月份，统计表与购买回执双份留档；购买前把各主体在保人数与人事概览 47 人口径交叉核对一次" },
+    { level: "high", title: "面试连续多周卡在「待反馈」，岗位空缺成本持续累积", impact: "上周已完成 AI 交付工程师面试 1 人、并进行简历筛选，本周仍为「待反馈后推进面试」，说明反馈环节迟迟未回，招聘链路停在同一个位置已逾数周，空缺岗位的工作量实际由现有人员分摊", action: "向用人方设定反馈截止日并明确决策人，逾期即视为不通过并转下一批简历；本周同时给出到面人数与录用意向两个数字，让招聘有结项口径" },
+    { level: "mid", title: "KOL 补充协议连续多周未定稿，履约与内容权属悬空", impact: "上周上周完成月度报告提供并推进轮椅小厨娘补充协议修正，本周仍为「推进补充协议沟通」，条款迟迟未落定期间，内容权属、发布节奏与付费条件均无最终约定，历史上已出现过皮蛋视频音频异常这类需追责返工的情形", action: "把争议条款逐条列出并标注各方责任人与截止日，签署后立刻并入 KOL 合同汇总台账；月度报告中固定增加一项「协议状态」栏位" },
+    { level: "mid", title: "月度报销与 ETC 发票的凭证链需一次做对", impact: "本周完成月度行政报销并提交 ETC 发票，叠加近期 IFC 保洁、素社租服、晞诚财务、云算力注册地等多笔费用支付，票据、审批与归集口径分散在多个主体，若凭证不齐或归类错误，后续对账与审计追溯成本很高", action: "按主体与费用类型建立报销归档目录，报销提交前做一次凭证完整性自查（发票、审批、付款回执三件套），ETC 发票单独按月归集留档" },
+    { level: "mid", title: "年会伴手礼进入执行期但方案与人数口径仍未拍板", impact: "上周已开始协助跟进年会伴手礼，年会拟于 2027 年 1 月 16 日举办，视觉方案「三套只能留一套」尚未定稿，且页面仍写 53 人（含股东）而周报概览为 47 人，口径不一致会直接导致物料数量与印制内容出错", action: "本周内锁定主题方案与伴手礼选品、预算，并按 47 人在职口径加股东另行明确印制数量；同步把年会页人数口径与周报对齐，避免两份材料打架" },
   ],
 
 
     aiTips: [
-    "<strong>锁年会</strong>：本周最该被工具管住的是伴手礼——用 AI 把选品方向、预算区间、比价记录、打样与到货节点拉成一张倒排表，别让唯一带硬截止日的事项靠记忆推进。",
-    "<strong>沉带教</strong>：协助与指导琪琦的两件事，正是把隐性经验显性化的时机——用 AI 把报销提交、伴手礼跟进各整理成一页操作清单，下周起转为她主做、你复核。",
-    "<strong>闭邀约</strong>：面试邀约已从「推进」走到「按反馈完成」，下一步要用数字结项：邀约几人、到面几人、反馈如何、未响应者何时转批，别让进展停在邀约环节。",
-    "<strong>收协议</strong>：轮椅小厨娘补充协议连续两周在跟进，用 AI 列出待确认条款与责任人，签完立即并入上周已整理的 KOL 合同汇总，让合同台账和协议状态始终同步。",
-    "<strong>固薪酬</strong>：joincom 工资表提交完成、MPF 供款申请已走，趁热用 AI 把考勤、社保、MPF 三套口径写成一页说明并归档，下月直接复用，不再逐月重算。",
+    "<strong>保减员</strong>：本周唯一不可逆的动作是社保公积金统计与购买——让 AI 把各主体在保名单与上年度减员记录做一次交叉核对，输出「应减未减 / 已减多缴」差异表，购买前过一遍，比事后补缴便宜得多。",
+    "<strong>催反馈</strong>：面试卡在「待反馈」已非本周新问题，用 AI 把候选人、面试时间、用人方反馈状态、逾期天数排成一张看板，并自动生成一句催办话术，把「等反馈」变成有截止日的事项。",
+    "<strong>定协议</strong>：轮椅小厨娘补充协议沟通多周未定，用 AI 把双方分歧条款逐条拆成「我方立场 / 对方诉求 / 可让步空间」三栏，谈之前先想清楚底线，签完直接并入 KOL 合同汇总台账。",
+    "<strong>理票据</strong>：月度报销与 ETC 发票叠加多笔主体费用，用 AI 生成一份报销自查清单（发票、审批、付款回执三件套）并按主体归类命名，一次做对，省掉下月对账时的翻找。",
+    "<strong>齐口径</strong>：年会物料的人数口径（周报 47 人与年会页 53 人）必须统一，用 AI 把在职 47 人与股东另列的口径写成一页对照表，同时把伴手礼选品、预算、到货节点拉成倒排表，两件事一并收口。",
   ],
 };
 
 let currentData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+const DATA_VERSION = '2026-12-14';
 
 /* ========== 渲染 ========== */
 function renderSubjects() {
   const tbody = document.getElementById('subjectBody');
   let html = '', total = 0;
-  currentData.subjects.forEach(s => {
-    const count = s.employees + s.boss + s.attached;
+  (currentData.subjects || []).forEach(s => {
+    const count = (s.employees || 0) + (s.attached || 0);
     total += count;
     html += `<tr><td>${s.name}<div class="sub-detail">${s.note}</div></td><td class="num">${count} 人</td></tr>`;
   });
@@ -411,7 +413,7 @@ function renderDetails() {
   const ul = document.getElementById('detailList');
   if (!ul) return;
   const tagMap = { out: ['tag tag-out','本周离职'], in: ['tag tag-in','本周入职'], absent: ['tag tag-absent','考勤异常'] };
-  ul.innerHTML = currentData.details.map(d => {
+  ul.innerHTML = (currentData.details || []).map(d => {
     const [cls, label] = tagMap[d.type] || tagMap.out;
     return `<li><span><span class="tag ${cls}">${label}</span><span class="editable" contenteditable="false">${d.text}</span></span><span class="editable" contenteditable="false" style="color:var(--sub);font-size:.76rem;">${d.who}</span></li>`;
   }).join('');
@@ -420,10 +422,11 @@ function renderDetails() {
 function renderModuleGrid(hostId, arr, progresses) {
   const host = document.getElementById(hostId);
   if (!host) return;
-  host.innerHTML = arr.map((m, i) => {
+  host.innerHTML = (arr || []).map((m, i) => {
     const p = progresses ? progresses[i] : 100;
+    const items = m.items || [];
     const pTxt = p === 0 ? '待启动' : (p === 100 ? '100%' : '进行中 ' + p + '%');
-    return `<div class="module-box"><h3>${m.title}</h3><ul>${m.items.map(it => '<li>' + it + '</li>').join('')}</ul><div class="progress-wrap"><div class="progress-bar"><div class="progress-fill" style="width:${p}%"></div></div><div class="progress-text">${pTxt}</div></div></div>`;
+    return `<div class="module-box"><h3>${m.title}</h3><ul>${items.map(it => '<li>' + it + '</li>').join('')}</ul><div class="progress-wrap"><div class="progress-bar"><div class="progress-fill" style="width:${p}%"></div></div><div class="progress-text">${pTxt}</div></div></div>`;
   }).join('');
 }
 
@@ -431,7 +434,7 @@ function renderRisks() {
   const host = document.getElementById('riskPanel');
   if (!host) return;
   let html = '';
-  currentData.risks.forEach(r => {
+  (currentData.risks || []).forEach(r => {
     const cls = r.level === 'high' ? 'risk-high' : 'risk-mid';
     const tag = r.level === 'high' ? '🔴 高' : '🟡 中';
     html += `<div class="risk-item"><span class="risk-tag ${cls}">${tag}</span><strong>${r.title}</strong><div class="risk-impact">影响：${r.impact}</div><div class="risk-action">应对：${r.action}</div></div>`;
@@ -442,7 +445,7 @@ function renderRisks() {
 function renderAI() {
   const host = document.getElementById('aiPanel');
   if (!host) return;
-  host.innerHTML = currentData.aiTips.map(t => `<div class="ai-tip">${t}</div>`).join('');
+  host.innerHTML = (currentData.aiTips || []).map(t => `<div class="ai-tip">${t}</div>`).join('');
 }
 
 
@@ -450,12 +453,18 @@ function renderAI() {
 
 
 function renderAll() {
-  renderSubjects();
-  renderDetails();
-  renderModuleGrid('lastWeekGrid', currentData.lastWeek, null);
-  renderModuleGrid('thisWeekGrid', currentData.thisWeek, [70, 60, 50, 0]);
-  renderRisks();
-  renderAI();
+  try {
+    renderSubjects();
+    renderDetails();
+    renderModuleGrid('lastWeekGrid', currentData.lastWeek, null);
+    renderModuleGrid('thisWeekGrid', currentData.thisWeek, [50, 60, 45, 0]);
+    renderRisks();
+    renderAI();
+  } catch (err) {
+    console.error('[renderAll]', err);
+    var box = document.getElementById('thisWeekGrid');
+    if (box) box.innerHTML = '<div class="module-box"><h3>数据加载异常</h3><ul><li>已自动回退到默认模板，请刷新页面；若仍异常请清除本页本地缓存。</li></ul></div>';
+  }
 }
 
 /* ========== 深色模式 ========== */
@@ -475,9 +484,9 @@ if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
 
 /* ========== 周次切换 + 数据存档 ========== */
 function switchWeek(v) {
-  if (v === 'current') { currentData = JSON.parse(JSON.stringify(DEFAULT_DATA)); renderAll(); return; }
+  if (v === 'current') { currentData = JSON.parse(JSON.stringify(DEFAULT_DATA)); store.set('dataVersion', DATA_VERSION); renderAll(); return; }
   const saved = store.get('week_' + v);
-  if (saved) { currentData = JSON.parse(saved); }
+  if (saved) { try { currentData = JSON.parse(saved); } catch(e) { currentData = JSON.parse(JSON.stringify(DEFAULT_DATA)); } }
   else { currentData = JSON.parse(JSON.stringify(DEFAULT_DATA)); }
   renderAll();
   showTip('已加载' + (v==='w35'?'第 35 周':'第 36 周') + '存档（无存档则用默认模板）');
@@ -588,6 +597,11 @@ function animateBars() {
 
 /* ========== 启动 ========== */
 window.addEventListener('DOMContentLoaded', () => {
+  // 旧版本本地存档结构可能与新版不一致，版本变更时自动清除，避免启动即空白
+  if (store.get('dataVersion') !== DATA_VERSION) {
+    ['current','w35','w36'].forEach(k => { try { localStorage.removeItem('week_' + k); } catch(e) {} });
+    store.set('dataVersion', DATA_VERSION);
+  }
   renderAll();
   initAnimations();
   animateBars();
